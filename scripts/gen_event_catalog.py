@@ -46,7 +46,9 @@ TARGET = ROOT / "src/st_aggrid/_event_catalog.py"
 
 # Below these counts something has gone wrong with the parse rather than with
 # AG Grid: the real lists have been in this ballpark for many major versions.
-MINIMUMS = {"grid": 80, "internal": 40, "column": 10, "row": 15}
+# AG Grid 37 cut _INTERNAL_EVENTS from 59 to 32 on purpose, so its floor sits
+# below that rather than at the old 40.
+MINIMUMS = {"grid": 80, "internal": 25, "column": 10, "row": 15}
 
 
 class GenerationError(RuntimeError):
