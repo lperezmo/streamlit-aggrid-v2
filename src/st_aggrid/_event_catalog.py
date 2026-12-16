@@ -4,14 +4,14 @@ Do not edit by hand. Regenerate with::
 
     python scripts/gen_event_catalog.py
 
-Generated from ag-grid-community 36.3.0, the version pinned in
+Generated from ag-grid-community 37.0.0, the version pinned in
 src/st_aggrid/frontend/package.json. CI runs the generator with ``--check``, so
 this file cannot drift from the bundled AG Grid without failing the build.
 """
 
 # The ag-grid-community release these names were read from. Reported in the
 # warning text so a user who hits it can tell which catalog was consulted.
-AG_GRID_VERSION = "36.3.0"
+AG_GRID_VERSION = "37.0.0"
 
 # _PUBLIC_EVENTS: what api.addEventListener publicly supports, and therefore
 # exactly what update_on may name.
@@ -75,6 +75,8 @@ GRID_EVENTS = frozenset(
         "dragStarted",
         "dragStopped",
         "expandOrCollapseAll",
+        "exportEnd",
+        "exportStart",
         "fillEnd",
         "fillStart",
         "filterChanged",
@@ -161,16 +163,13 @@ ROW_NODE_ONLY_EVENTS = frozenset(
     {
         "allChildrenCountChanged",
         "cellChanged",
-        "childIndexChanged",
         "dataChanged",
         "displayedChanged",
         "draggingChanged",
         "expandedChanged",
-        "firstChildChanged",
         "groupChanged",
         "hasChildrenChanged",
         "heightChanged",
-        "lastChildChanged",
         "masterChanged",
         "mouseEnter",
         "mouseLeave",
@@ -191,64 +190,37 @@ ROW_NODE_ONLY_EVENTS = frozenset(
 # message.
 INTERNAL_EVENTS = frozenset(
     {
-        "advancedFilterEnabledChanged",
         "alignedGridColumn",
         "alignedGridScroll",
         "bodyHeightChanged",
         "cellEditValuesChanged",
         "cellFocusCleared",
-        "chartTitleEdit",
         "checkboxChanged",
-        "columnContainerWidthChanged",
-        "columnGroupHeaderHeightChanged",
-        "columnHeaderEditHighlightChanged",
-        "columnHeaderHeightChanged",
         "columnHoverChanged",
         "columnPanelItemDragEnd",
         "columnPanelItemDragStart",
-        "columnShowValuesAsChanged",
-        "dataTypesInferred",
-        "displayedColumnsWidthChanged",
         "displayedRowsChanged",
         "fieldPickerValueSelected",
         "fieldValueChanged",
         "filterClosed",
         "filterDestroyed",
         "filterHandlerDestroyed",
-        "filterSwitched",
+        "filterModifiedListened",
         "flashCells",
         "fullWidthRowFocused",
         "gridOptionsChanged",
-        "gridViewportWidthChanged",
-        "headerHeightChanged",
-        "headerRowsChanged",
         "heightScaleChanged",
         "keyShortcutChangedCellEnd",
         "keyShortcutChangedCellStart",
-        "leftPinnedWidthChanged",
-        "overlayExclusiveChanged",
-        "paginationPixelOffsetChanged",
-        "pinnedHeightChanged",
-        "recalculateRowBounds",
         "richSelectListRowSelected",
-        "rightPinnedWidthChanged",
         "rowContainerHeightChanged",
         "rowCountReady",
-        "rowDataUpdateStarted",
         "rowDragVisibilityChanged",
         "rowExpansionStateChanged",
-        "rowNodeDataChanged",
-        "scrollGapChanged",
         "scrollVisibilityChanged",
-        "scrollbarWidthChanged",
-        "showRowGroupColsSetChanged",
         "sideBarUpdated",
         "stickyBottomOffsetChanged",
         "stickyTopOffsetChanged",
-        "storeUpdated",
         "stylesChanged",
-        "suppressFieldDotNotation",
-        "suppressMenuHide",
-        "suppressMovableColumns",
     }
 )
