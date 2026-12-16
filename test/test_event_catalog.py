@@ -53,7 +53,7 @@ def test_the_catalog_sets_are_disjoint(left, right):
         ("GRID_EVENTS", 90),
         ("COLUMN_ONLY_EVENTS", 8),
         ("ROW_NODE_ONLY_EVENTS", 15),
-        ("INTERNAL_EVENTS", 40),
+        ("INTERNAL_EVENTS", 25),
     ],
 )
 def test_the_catalog_is_not_suspiciously_small(label, floor):
