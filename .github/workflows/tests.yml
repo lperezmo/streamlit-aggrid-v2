@@ -151,9 +151,9 @@ jobs:
       - run: bun run typecheck
         working-directory: src/st_aggrid/frontend
 
-  # bun fmt is stable since 1.4.4, but bun lint is canary-only until a stable
-  # release ships it, so this job runs canary while every other job stays on the
-  # bun version pinned in package.json. Neither needs node_modules.
+  # bun lint ships in stable Bun since 1.5, so this job uses the same
+  # bun version pinned in package.json as every other job. Neither needs
+  # node_modules.
   format-and-lint:
     name: Format and lint frontend
     runs-on: ubuntu-latest
@@ -162,7 +162,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
         with:
-          bun-version: canary
+          bun-version-file: src/st_aggrid/frontend/package.json
       - run: bun fmt --check .
         working-directory: src/st_aggrid/frontend
       - run: bun lint --max-warnings 0 --format github
