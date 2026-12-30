@@ -20,7 +20,7 @@
     "not op_mini all"
   ],
   "dependencies": {
-    "@fontsource/source-sans-pro": "^5.3.1",
+    "@fontsource/source-sans-pro": "^6.0.1",
     "@streamlit/component-v2-lib": "^0.2.0",
     "ag-charts-enterprise": "^15.0.0",
     "ag-grid-community": "^37.0.0",

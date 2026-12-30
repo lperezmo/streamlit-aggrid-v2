@@ -5,7 +5,7 @@
     "": {
       "name": "st-aggrid-frontend",
       "dependencies": {
-        "@fontsource/source-sans-pro": "^5.3.1",
+        "@fontsource/source-sans-pro": "^6.0.1",
         "@streamlit/component-v2-lib": "^0.2.0",
         "ag-charts-enterprise": "^15.0.0",
         "ag-grid-community": "^37.0.0",
@@ -28,7 +28,7 @@
     },
   },
   "packages": {
-    "@fontsource/source-sans-pro": ["@fontsource/source-sans-pro@5.3.1", "", {}, "sha512-9MhzXLh4F7fvldvvZtswkujFgMFLkIo0W9bYSps4KO2mpWLzSmSwQbFNt03ePyOO3kTCw+kwSk6hmv9yXWV+Jg=="],
+    "@fontsource/source-sans-pro": ["@fontsource/source-sans-pro@6.0.1", "", {}, "sha512-xFE08EJNFcndnmp0Tm315GWALuaG8V6jV9A0mxyS34IYrQsQoiZNG+FUAMZpRZnel4LJp733/yJ6RiX/bQKWLQ=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.164.0", "", {}, "sha512-1JjEcP70HexWwqyVcprAljkmeuPuX455ayiUrqnbXEt3NeN/N0+qxCkln3Gywccyd625TfmrqY3nwoLyKO6r6g=="],
 
