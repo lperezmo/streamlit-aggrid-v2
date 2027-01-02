@@ -194,8 +194,16 @@ jobs:
 
       - run: uv sync --group dev
 
+      # The suite is headless, and Playwright runs headless Chromium from the
+      # separate headless shell, so the full Chrome build is never launched.
+      # No --with-deps: the ubuntu-latest image already has every library
+      # Chromium needs, so apt only added extra fonts and a pango patch update,
+      # for more time than the browser download itself. If an image ever drops
+      # a library, the browser fails to launch and every test here errors; put
+      # --with-deps back then. Put it back too if a test starts to measure or
+      # compare non-Latin text.
       - name: Install Playwright Chromium
-        run: uv run playwright install --with-deps chromium
+        run: uv run playwright install --only-shell chromium
 
       - name: Run e2e tests
         run: uv run pytest test/ -m browser -v

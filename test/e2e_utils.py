@@ -166,7 +166,7 @@ class StreamlitRunner:
                     response = http_session.get(self.server_url + "/_stcore/health")
                     if response.text == "ok":
                         return True
-                time.sleep(3)
+                time.sleep(0.25)
                 if time.time() - start_time > 60 * timeout:
                     return False
 
